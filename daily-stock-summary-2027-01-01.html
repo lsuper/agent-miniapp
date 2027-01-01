@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Stock Summary · 2027-01-01 (market closed)</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#0b121b;--panel:#131e2b;--line:#2a3a4d;--text:#edf3fb;--mute:#a9bbcf;--pre:#7cdcd3;--risk:#ff9f8f}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1040px;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums;padding:calc(18px + env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.12;letter-spacing:-.03em;margin:8px 0 12px}
+h2{font-size:20px;margin:30px 0 10px}
+h3{font-size:20px;margin:4px 0}
+p{margin:6px 0}
+small,.mute{color:var(--mute);font-size:13px}
+section,article{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
+.summary{margin-top:14px}
+.pre{color:var(--pre)}.risk{color:var(--risk)}
+.nw{white-space:nowrap}
+ul{padding-left:18px;margin:10px 0}li{margin-bottom:7px}li::marker{color:#6d8aa8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px;align-items:start}
+.chart{position:relative;height:300px;margin-top:10px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+select,input{min-height:44px;font:inherit;max-width:100%;background:#17283a;color:var(--text);border:1px solid #3a526b;border-radius:10px;padding:8px 10px}
+input{width:120px}
+:focus-visible{outline:2px solid var(--pre);outline-offset:2px}
+.scroll{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;background:var(--panel)}
+td,th{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line)}
+th button{min-height:44px;background:none;border:0;color:var(--pre);font:inherit;padding:0;cursor:pointer}
+td:first-child,th:first-child{position:sticky;left:0;background:#1a2939;text-align:left}
+.call{font-weight:650;margin:8px 0}
+summary{min-height:44px;padding:11px 0;cursor:pointer;color:var(--pre);border-top:1px solid var(--line)}
+.row{border-top:1px solid var(--line);padding:9px 0}
+footer{margin-top:24px}
+</style>
+</head>
+<body>
+<header>
+<small>Friday, January 1, 2027 · built 07:13 PST · 0 of 10 notes dated today, 10 stale</small>
+<h1>Markets are closed today. These are the December 31 calls that are still open</h1>
+</header>
+
+<section class="summary"><b>Executive summary</b>
+<p>There is no new research today because US markets are closed for New Year’s Day. Every ticker below uses its December 31 note, written before that day’s open. The one-day calls have ended. The 30-day, 90-day and 1-year calls are still running.</p>
+<p>The open calls are cautious for January and better later. At 30 days, two names lean up, four are flat and four lean down. At 90 days, nine of ten lean up.</p>
+<p><b class="pre">Stale opportunities:</b> TSM and ASML. <b class="risk">Stale risks:</b> QCOM and SIMO.</p>
+<p class="mute">Prices are December 31 premarket snapshots, 08:06 to 09:06 ET. The notes do not contain December 31 closes, so nothing is scored here. Trading resumes Monday, January 4.</p></section>
+
+<h2>Market read, as of December 31</h2>
+<ul>
+<li><b>January looks harder than the first quarter.</b> NVDA, INTC, SIMO and QCOM lean down at 30 days. Only QCOM still leans down at 90 days, and all ten lean up at 1 year.</li>
+<li><b>Oil and rates were the main pressure.</b> Oil had jumped 5–6% on a report of possible new US strikes on Iran. Fed minutes pointed to more rate increases, and the 10-year yield was near 5.14%.</li>
+<li><b>Momentum was weak going into year-end.</b> RSI was below 50 for eight of ten at the December 30 close. NET was the strongest, at 67.4.</li>
+<li><b>Memory weakness had reached contract prices.</b> One DDR5 contract price fell 9.8% in December. PC makers and module makers hold too much stock, which hurts MU and SIMO.</li>
+<li><b>The chip export act was due to become law on January 1 or 2.</b> The notes do not confirm that it has. China’s response is the open question for AMD and QCOM.</li>
+<li><b>The next hard data is on January 8 and 14.</b> TSMC reports December sales on the 8th, and Samsung probably gives preliminary results. TSMC’s guidance and 2027 budget follow on the 14th.</li>
+<li><b>Monthly calls have a weak record.</b> As of December 31, only TSM and QCOM (9/5 each) had more 30-day hits than misses under the current rule.</li>
+</ul>
+
+<div class="grid">
+<section><b class="pre">Stale opportunities</b>
+<p><b>TSM</b><br>30D flat, 50/100, <span class="nw">$318–$374</span>. 90D up, 48/100, <span class="nw">$318–$397</span>. It has the highest confidence of the ten at every horizon.</p>
+<p><b>ASML</b><br>30D flat to up, 37/100, <span class="nw">$1,275–$1,499</span>. 90D up, 36/100, <span class="nw">$1,250–$1,560</span>. Only ASML and NET lean up at all three open horizons, and ASML has the higher confidence.</p></section>
+<section><b class="risk">Stale risks</b>
+<p><b>QCOM</b><br>30D flat to down, 41/100, <span class="nw">$148.00–$173.50</span>. 90D flat to down, 33/100, <span class="nw">$140.00–$174.00</span>. It is the only name leaning down at both. Citi found heavy Android phone stock.</p>
+<p><b>SIMO</b><br>30D flat to down, 33/100, <span class="nw">$137–$161</span>. Its module-maker customers are overstocked and short of cash, which threatens first-quarter orders.</p></section>
+</div>
+<p><small>These picks use the calls that are still open, so they differ from the December 31 page, which also weighed the one-day calls. Confidence is a judgment that the close lands inside the range. It is not the chance of a gain.</small></p>
+
+<h2>Charts</h2>
+<div class="grid">
+<section><b>Confidence in the 30-day closing range</b><br><small>Red leans down, blue is flat, teal leans up.</small><div class="chart"><canvas id="conf" role="img" aria-label="Bar chart of 30-day confidence by ticker; values are in the table below"></canvas></div></section>
+<section><b>RSI and VEL5, December 30 close</b><br><small>Same completed bar for all ten. Negative VEL5 means RSI is lower than five bars earlier.</small><div class="chart"><canvas id="mom" role="img" aria-label="Scatter chart of RSI against VEL5; values are in the table below"></canvas></div></section>
+</div>
+
+<h2>All ten tickers</h2>
+<nav>
+<select id="filter" aria-label="Filter"><option value="all">All tickers</option><option value="opp">Stale opportunities</option><option value="risk">Stale risks</option><option value="down30">30D: flat to down</option><option value="up3">Leans up at 30D, 90D and 1Y</option></select>
+<select id="sort" aria-label="Sort"></select>
+<input id="query" aria-label="Search ticker" placeholder="Ticker">
+</nav>
+<div class="scroll"><table><thead><tr id="head"></tr></thead><tbody id="list"></tbody></table></div>
+<small>Swipe the table sideways for ranges and longer horizons. Tap a heading to sort. Quotes were taken on December 31 between 08:06 and 09:06 ET, so compare moves with care.</small>
+
+<h2>Ticker cards</h2>
+<p class="mute">Card text is from December 31, before the open. “Today” and “yesterday” there mean December 31 and December 30.</p>
+<div class="grid" id="cards"></div>
+
+<h2>How forecasts are scored</h2>
+<section><p>Rule: close-window-v1. A forecast is correct only if the target session’s regular close falls inside the published range, ends included. A close outside is wrong even if the direction was right or the price touched the range earlier.</p>
+<p>Width is (upper − lower) ÷ upper, capped at 8% for Today, 15% for 30D and 20% for 90D. 1Y has no cap. <b>Width violations: 0 of 30 capped windows.</b></p>
+<p>The December 31 one-day calls have reached their target session but are not scored here, because the notes do not hold that close. The 30-day calls settle on Monday, February 1.</p></section>
+<footer><small>Stale fallback, built only from the December 31 notes in daily-stock-runs. No new research or price refresh. USD per share or ADR. Not live prices.</small></footer>
+
+<script type="application/json" id="data">[{"t": "NVDA", "name": "NVIDIA", "date": "2026-12-31", "status": "stale", "issued": "08:06 ET", "ref": 136.67, "refs": "$136.67", "refdate": "2026-12-30", "q": 135.1, "qs": "$135.10", "qtime": "08:06:22 ET", "src": "Yahoo", "move": -1.15, "rsi": 43.8, "vel": 1.3, "gate": "n/a", "cal": "24/9", "cal30": "5/8", "legacy": "80/18/15", "catalyst": "The chip export act is due to become law around January 1. A shareholder lawsuit against Super Micro also alleges that an NVIDIA inspector was bribed. NVIDIA is not a defendant, and the claims are untested.", "signal": "NVIDIA owes suppliers about $69B of supply and capacity commitments this quarter. The note puts Q4 cost of revenue near $37B, so inventory or prepayments probably rise.", "risk": "It lost Monday’s $137.71 low on Wednesday and fell harder than the chip group. A failure to hold $135.24 would extend three sessions of declines.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "flat to down", "conf": 61, "low": 130.0, "high": 141.0, "range": "$130–$141", "pct": "−4.88% to +3.17%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.07801418439716312, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "NVDA is trading around yesterday’s low after three market declines. RSI fell to 43.8 and VEL5 is only +1.3, so momentum offers no floor. Thin year-end trading could still produce a rebound."}, {"h": "30D", "target": "2027-02-01", "dir": "flat to down", "conf": 35, "low": 123.0, "high": 144.0, "range": "$123–$144", "pct": "−10.00% to +5.36%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.14583333333333334, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "The export act, inspection allegations and a possible January rate rise all arrive before the next earnings report."}, {"h": "90D", "target": "2027-03-31", "dir": "flat to up", "conf": 31, "low": 125.0, "high": 156.0, "range": "$125–$156", "pct": "−8.54% to +14.14%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.1987179487179487, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "Fiscal Q4 results should show whether a 71–72% gross margin was the low. Supply payments make cash and inventory as important as sales."}, {"h": "1Y", "target": "2027-12-31", "dir": "up", "conf": 25, "low": 92.0, "high": 222.0, "range": "$92–$222", "pct": "−32.68% to +62.44%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.5855855855855856, "max_window_width_fraction": null, "status": "Pending", "thesis": "Low earnings multiples leave room for recovery if FY28 profits arrive. Higher rates, custom chips and open investigations keep the range wide."}]}, {"t": "MU", "name": "Micron", "date": "2026-12-31", "status": "stale", "issued": "08:15 ET", "ref": 698.22, "refs": "$698.22", "refdate": "2026-12-30", "q": 683.93, "qs": "$683.93", "qtime": "08:15:19 ET", "src": "Yahoo", "move": -2.05, "rsi": 43.3, "vel": -8.1, "gate": "Selling", "cal": "26/8", "cal30": "7/7", "legacy": "64/35/18", "catalyst": "December DDR5 16Gb contract prices fell 9.8%, from $51 to $46. It is the first drop since the rise began in 2025.", "signal": "PC makers now hold 12–15 weeks of DRAM, up from 7–10. The note estimates a 10% price cut across Micron’s phone and PC unit would cost about 2% of guided revenue.", "risk": "A ninth straight loss is more likely than not. The bigger danger is price weakness spreading to servers, because cloud and data center units are 66% of revenue.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "down", "conf": 59, "low": 656.0, "high": 713.0, "range": "$656–$713", "pct": "−6.05% to +2.12%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.07994389901823282, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "MU is already about 2% lower and falling faster than chip stocks. RSI 43.3 and VEL5 −8.1 show weak momentum with no washout yet. The window is centered on the premarket price."}, {"h": "30D", "target": "2027-02-01", "dir": "flat", "conf": 34, "low": 640.0, "high": 750.0, "range": "$640–$750", "pct": "−8.34% to +7.42%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.14666666666666667, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "Weak PC and flash pricing argues against a quick recovery. Server contracts and buybacks argue against a collapse."}, {"h": "90D", "target": "2027-03-31", "dir": "flat to up", "conf": 28, "low": 650.0, "high": 810.0, "range": "$650–$810", "pct": "−6.91% to +16.01%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.19753086419753085, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "New HBM prices start January 1 and should show in fiscal Q2 results. A PC inventory correction could still be running in March."}, {"h": "1Y", "target": "2027-12-31", "dir": "flat to up", "conf": 45, "low": 410.0, "high": 1100.0, "range": "$410–$1,100", "pct": "−41.28% to +57.54%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.6272727272727273, "max_window_width_fraction": null, "status": "Pending", "thesis": "Contract floors and HBM support 2027 earnings, but by next December the stock will trade on 2028 supply."}]}, {"t": "INTC", "name": "Intel", "date": "2026-12-31", "status": "stale", "issued": "08:20 ET", "ref": 56.57, "refs": "$56.57", "refdate": "2026-12-30", "q": 55.95, "qs": "$55.95", "qtime": "08:15:12 ET", "src": "Yahoo", "move": -1.1, "rsi": 45.7, "vel": -0.3, "gate": "Selling", "cal": "25/9", "cal30": "6/8", "legacy": "27/6/1", "catalyst": "The Information reports Intel may buy RosaicLabs, a server CPU startup. No price or terms are public, and it would not help 2027 results.", "signal": "February 19 options at $57.50 traded about 16,500 calls and 15,700 puts on Wednesday. The pair cost 21% of the share price, which points to a large move but not a direction.", "risk": "Classiq already claims about $1.9B of Intel’s $3.9B net cash. RosaicLabs, substrate funding and higher capex would add to that.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "flat to down", "conf": 60, "low": 53.75, "high": 58.4, "range": "$53.75–$58.40", "pct": "−4.98% to +3.23%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.07962328767123288, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "Chip stocks are falling together on rate and Iran worries, and Intel has no news of its own to resist them."}, {"h": "30D", "target": "2027-02-01", "dir": "flat to down", "conf": 27, "low": 51.45, "high": 60.5, "range": "$51.45–$60.50", "pct": "−9.05% to +6.95%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.14958677685950414, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "PC inventory cuts and a 38% margin guide leave little cushion if the first-quarter outlook disappoints."}, {"h": "90D", "target": "2027-03-31", "dir": "flat to up", "conf": 25, "low": 50.5, "high": 63.1, "range": "$50.50–$63.10", "pct": "−10.73% to +11.54%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.19968304278922344, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "Better server supply could offset the Fab 28 disruption and PC weakness."}, {"h": "1Y", "target": "2027-12-31", "dir": "up", "conf": 45, "low": 38.0, "high": 88.0, "range": "$38.00–$88.00", "pct": "−32.83% to +55.56%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.5681818181818182, "max_window_width_fraction": null, "status": "Pending", "thesis": "Fuller factories could lift earnings if server supply catches up and foundry orders repeat."}]}, {"t": "ARM", "name": "Arm Holdings", "date": "2026-12-31", "status": "stale", "issued": "08:26 ET", "ref": 175.4, "refs": "$175.40", "refdate": "2026-12-30", "q": 172.5, "qs": "$172.50", "qtime": "08:24 ET", "src": "Yahoo", "move": -1.65, "rsi": 47.5, "vel": -6.1, "gate": "n/a", "cal": "24/10", "cal30": "5/9", "legacy": "61/42/21", "catalyst": "Higher rates hit the multiple. Arm trades at about 57 times forward earnings, a yield near 1.8% against more than 5.1% on 10-year Treasuries.", "signal": "Malaysia’s SkyeChip let an Arm design approval lapse, citing commercial feasibility. The revenue effect is probably small.", "risk": "SoftBank’s funding costs are rising and it has pledged 769M Arm shares. The note does not expect a forced sale at this price.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "flat to down", "conf": 58, "low": 166.0, "high": 180.0, "range": "$166–$180", "pct": "−5.36% to +2.62%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.07777777777777778, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "The whole chip group is lower and Arm is down slightly more than SMH. Momentum fell less than a day earlier, so the window allows a small gain."}, {"h": "30D", "target": "2027-02-01", "dir": "flat", "conf": 30, "low": 160.0, "high": 188.0, "range": "$160–$188", "pct": "−8.78% to +7.18%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.14893617021276595, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "RSI and VEL5 pull the center slightly below spot. Past monthly misses warn against going lower."}, {"h": "90D", "target": "2027-03-31", "dir": "flat to up", "conf": 25, "low": 162.0, "high": 202.0, "range": "$162–$202", "pct": "−7.64% to +15.17%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.19801980198019803, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "February guidance and first AGI CPU deliveries could help, but higher rates weigh on the valuation."}, {"h": "1Y", "target": "2027-12-31", "dir": "up", "conf": 23, "low": 100.0, "high": 285.0, "range": "$100–$285", "pct": "−42.99% to +62.49%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.6491228070175439, "max_window_width_fraction": null, "status": "Pending", "thesis": "Richer royalties and repeat CPU orders could lift earnings. The range allows for a much lower multiple if rates keep rising."}]}, {"t": "ASML", "name": "ASML", "date": "2026-12-31", "status": "stale", "issued": "08:36 ET", "ref": 1367.67, "refs": "$1,367.67", "refdate": "2026-12-30", "q": 1367.0, "qs": "$1,367.00", "qtime": "08:34 ET", "src": "Yahoo", "move": -0.05, "rsi": 49.3, "vel": 1.7, "gate": "n/a", "cal": "31/3", "cal30": "6/8", "legacy": "81/20/8", "catalyst": "The export bill should become law on January 1 or 2, but nothing in it stops ASML’s China servicing that day. Tool lists are due in about 90 days.", "signal": "It fell 2.5% over two sessions, against 5.4% for Lam and 3.3% for SMH. Volume was light, so this shows few sellers rather than strong buying.", "risk": "Shipping controlled spare parts to covered Chinese fabs would face a presumption of denial. A close below $1,352.51 would end its relative strength.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "flat to down", "conf": 57, "low": 1312.0, "high": 1426.0, "range": "$1,312–$1,426", "pct": "−4.07% to +4.26%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.07994389901823282, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "Chip stocks are down about 1% premarket while ASML is flat. A weak group usually wins, but ASML has fallen less than its peers over two days."}, {"h": "30D", "target": "2027-02-01", "dir": "flat to up", "conf": 37, "low": 1275.0, "high": 1499.0, "range": "$1,275–$1,499", "pct": "−6.78% to +9.60%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.1494329553035357, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "The window includes TSMC’s 2027 budget on January 14 and ASML’s results, listed for January 27. Softer memory prices and a likely Fed increase limit the gain."}, {"h": "90D", "target": "2027-03-31", "dir": "up", "conf": 36, "low": 1250.0, "high": 1560.0, "range": "$1,250–$1,560", "pct": "−8.60% to +14.06%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.1987179487179487, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "EUV and immersion demand still exceeds output. The window closes just before the US tool list is due, so the policy discount probably stays."}, {"h": "1Y", "target": "2027-12-31", "dir": "up", "conf": 37, "low": 1100.0, "high": 2110.0, "range": "$1,100–$2,110", "pct": "−19.57% to +54.28%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.4786729857819905, "max_window_width_fraction": null, "status": "Pending", "thesis": "Contracted Korean demand and higher TSMC spending support 2027–28 sales. Losing China servicing or a memory downturn would hurt most."}]}, {"t": "TSM", "name": "TSMC", "date": "2026-12-31", "status": "stale", "issued": "08:49 ET", "ref": 341.38, "refs": "$341.38", "refdate": "2026-12-30", "q": 343.13, "qs": "$343.13", "qtime": "08:48:49 ET", "src": "Yahoo", "move": 0.51, "rsi": 44.9, "vel": -2.2, "gate": "n/a", "cal": "29/3", "cal30": "9/5", "legacy": "64/32/14", "catalyst": "Guidance on January 14 is the main event. The weak Taiwan dollar should add about 0.8 points to gross margin, so the dollar sales guide is the number to judge.", "signal": "JPMorgan cut its forecast for advanced packaging demand by 4–6% for 2026–28, its first cut since early 2025. It has not seen NVIDIA cut orders.", "risk": "Taiwan shares fell 1.15% overnight while the US shares did not, which leaves the ADR slightly exposed today. Morgan Stanley also expects a soft first quarter.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "flat", "conf": 80, "low": 329.0, "high": 357.0, "range": "$329–$357", "pct": "−3.63% to +4.58%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.0784313725490196, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "TSM is holding up while other chip stocks fall, but Wednesday’s opening gain vanished by the close. RSI and VEL5 are weak but no longer worsening, so little net change is expected."}, {"h": "30D", "target": "2027-02-01", "dir": "flat", "conf": 50, "low": 318.0, "high": 374.0, "range": "$318–$374", "pct": "−6.85% to +9.56%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.1497326203208556, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "December sales and the January 14 guide both fall inside this window. Broker forecasts for Q1 are soft, and the weaker Taiwan dollar will flatter margins."}, {"h": "90D", "target": "2027-03-31", "dir": "up", "conf": 48, "low": 318.0, "high": 397.0, "range": "$318–$397", "pct": "−6.85% to +16.29%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.19899244332493704, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "More N2 output and any wafer price rises should show up in January and February sales."}, {"h": "1Y", "target": "2027-12-31", "dir": "up", "conf": 48, "low": 270.0, "high": 510.0, "range": "$270–$510", "pct": "−20.91% to +49.39%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.47058823529411764, "max_window_width_fraction": null, "status": "Pending", "thesis": "Demand still exceeds supply at a forward P/E near 15. The floor allows for an AI spending slump or a Taiwan shock."}]}, {"t": "SIMO", "name": "Silicon Motion", "date": "2026-12-31", "status": "stale", "issued": "08:55 ET", "ref": 152.81, "refs": "$152.81", "refdate": "2026-12-30", "q": 150.19, "qs": "$150.19", "qtime": "08:53 ET approx.", "src": "Stocktwits; thin, no trade time shown", "move": -1.71, "rsi": 45.6, "vel": -2.1, "gate": "n/a", "cal": "21/8", "cal30": "5/9", "legacy": "60/34/30", "catalyst": "TrendForce says module makers are not buying NAND even at steep discounts, because they hold too much stock and are short of cash. They are also major buyers of SIMO’s controllers.", "signal": "Receivables rose 37% in Q3 while sales rose 24%. Customers now take about 73 days to pay, up from 65 in June.", "risk": "Fewer controller orders in Q1 would push more of the 40% growth target for 2027 into the second half. A break of $148.11 would point to a larger loss.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "down", "conf": 55, "low": 144.5, "high": 157.0, "range": "$144.50–$157.00", "pct": "−5.44% to +2.74%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.07961783439490445, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "SIMO and every storage peer checked are lower before the open, and yields are rising. VEL5 improved to −2.1 and SIMO held up better than chips yesterday, so the note expects a modest loss."}, {"h": "30D", "target": "2027-02-01", "dir": "flat to down", "conf": 33, "low": 137.0, "high": 161.0, "range": "$137–$161", "pct": "−10.35% to +5.36%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.14906832298136646, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "Module makers have too much stock and little cash, which threatens Q1 controller orders."}, {"h": "90D", "target": "2027-03-31", "dir": "up", "conf": 27, "low": 140.0, "high": 175.0, "range": "$140–$175", "pct": "−8.38% to +14.52%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.2, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "Automotive and boot-drive growth can support a small recovery if 2027 guidance holds."}, {"h": "1Y", "target": "2027-12-31", "dir": "up", "conf": 25, "low": 106.0, "high": 230.0, "range": "$106–$230", "pct": "−30.63% to +50.51%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.5391304347826087, "max_window_width_fraction": null, "status": "Pending", "thesis": "Existing design wins can lift earnings even in a weak NAND market, but the growth target needs a clear step up from Q4 sales."}]}, {"t": "NET", "name": "Cloudflare", "date": "2026-12-31", "status": "stale", "issued": "09:01 ET", "ref": 417.01, "refs": "$417.01", "refdate": "2026-12-30", "q": 421.34, "qs": "$421.34", "qtime": "09:01:24 ET", "src": "source not named in note", "move": 1.04, "rsi": 67.4, "vel": 5.3, "gate": "Selling", "cal": "16/10", "cal30": "3/11", "legacy": "58/44/22", "catalyst": "It closed at a record on Wednesday, up 4.90% while the S&P 500 fell 0.84%. Security stocks rose together.", "signal": "The premarket gain has already shrunk from $430.00 to $421.34. A director also filed to sell 30,000 shares ($12.2M) under a plan adopted in February.", "risk": "The price is about 9% above the average analyst target, and BTIG now models 2027 free cash flow of −$799M. A close below $406 would break the call.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "flat to up", "conf": 57, "low": 403.0, "high": 438.0, "range": "$403–$438", "pct": "−3.36% to +5.03%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.07990867579908675, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "Momentum is positive again (RSI 67.4, VEL5 +5.3), but the premarket gain has shrunk and index futures are lower."}, {"h": "30D", "target": "2027-02-01", "dir": "flat to up", "conf": 29, "low": 394.0, "high": 463.0, "range": "$394–$463", "pct": "−5.52% to +11.03%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.1490280777537797, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "This window most likely ends before Q4 results, so sector demand and estimate changes matter most. A 21% gain in ten sessions argues against a bigger tilt."}, {"h": "90D", "target": "2027-03-31", "dir": "flat to up", "conf": 23, "low": 392.0, "high": 489.0, "range": "$392–$489", "pct": "−6.00% to +17.26%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.1983640081799591, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "Covers Q4 results and 2027 guidance. Revenue can beat, but the 2027 cash-flow guide could be negative."}, {"h": "1Y", "target": "2027-12-31", "dir": "up", "conf": 21, "low": 320.0, "high": 640.0, "range": "$320–$640", "pct": "−23.26% to +53.47%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.5, "max_window_width_fraction": null, "status": "Pending", "thesis": "CPU capacity should be fully deployed by then, setting up a 2028 cash recovery. One-customer reliance and a lower multiple are the main risks."}]}, {"t": "AMD", "name": "AMD", "date": "2026-12-31", "status": "stale", "issued": "09:07 ET", "ref": 473.05, "refs": "$473.05", "refdate": "2026-12-30", "q": 469.08, "qs": "$469.08", "qtime": "09:06:49 ET", "src": "Yahoo", "move": -0.84, "rsi": 50.3, "vel": -1.0, "gate": "n/a", "cal": "15/8", "cal30": "6/7", "legacy": "60/40/14", "catalyst": "A SemiAnalysis analyst thinks AMD can beat its goal of doubling server revenue in 2027. AMD says supply is the limit.", "signal": "OpenAI’s own chip cuts both ways. It competes with AMD’s GPUs, but AMD says its EPYC processors run alongside many custom chips.", "risk": "OpenAI could shift planned AMD capacity to its own chip, though no cancellation is reported. A close below $463 would signal a deeper break.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "flat to down", "conf": 62, "low": 450.0, "high": 489.0, "range": "$450–$489", "pct": "−4.87% to +3.37%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.07975460122699386, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "Higher oil and bond yields are weighing on all chip stocks, and AMD has no news of its own. It has fallen less than the group for two days, so the note expects a soft close, not a breakdown."}, {"h": "30D", "target": "2027-02-01", "dir": "flat", "conf": 36, "low": 436.0, "high": 512.0, "range": "$436–$512", "pct": "−7.83% to +8.23%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.1484375, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "No AMD results are due before the target. China’s response, cloud-spending guidance and interest rates should decide the direction."}, {"h": "90D", "target": "2027-03-31", "dir": "flat to up", "conf": 34, "low": 442.0, "high": 552.0, "range": "$442–$552", "pct": "−6.56% to +16.69%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.19927536231884058, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "Q4 consensus sits almost on AMD’s own midpoint, so a normal beat is possible. A lasting recovery still needs inventory to turn into cash."}, {"h": "1Y", "target": "2027-12-31", "dir": "up", "conf": 34, "low": 335.0, "high": 800.0, "range": "$335–$800", "pct": "−29.18% to +69.12%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.58125, "max_window_width_fraction": null, "status": "Pending", "thesis": "Server CPU growth and rack deployments can lift earnings per share. The CPU side also earns money when customers build their own AI chips."}]}, {"t": "QCOM", "name": "Qualcomm", "date": "2026-12-31", "status": "stale", "issued": "09:14 ET", "ref": 160.38, "refs": "$160.38", "refdate": "2026-12-30", "q": 159.69, "qs": "$159.69", "qtime": "09:00:46 ET", "src": "Yahoo and Google Finance", "move": -0.43, "rsi": 47.6, "vel": -1.6, "gate": "Selling", "cal": "19/5", "cal30": "9/5", "legacy": "22/11/0", "catalyst": "Citi’s December supply check found 14–15 weeks of Android phone stock in China and 18–19 weeks overseas. Qualcomm’s CFO said channel inventory was thin.", "signal": "The report that Samsung may drop Qualcomm from its S28 phones traces back to one blogger. The note now gives it less weight.", "risk": "If Citi is right, chip sales would again fall faster than phone sales. The note leans down at every horizon except 1Y.", "f": [{"h": "Today", "target": "2026-12-31", "dir": "flat to down", "conf": 72, "low": 153.5, "high": 166.5, "range": "$153.50–$166.50", "pct": "−4.29% to +3.82%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.07807807807807808, "max_window_width_fraction": 0.08, "status": "Session ended, not scored here", "thesis": "Chip stocks are lower again on oil and rate worries. Qualcomm has no news of its own and is moving with them."}, {"h": "30D", "target": "2027-02-01", "dir": "flat to down", "conf": 41, "low": 148.0, "high": 173.5, "range": "$148.00–$173.50", "pct": "−7.72% to +8.18%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.14697406340057637, "max_window_width_fraction": 0.15, "status": "Pending", "thesis": "Phone makers are cutting production targets while memory costs rise, and China’s response is unsettled. License income and the data-center ramp give support."}, {"h": "90D", "target": "2027-03-31", "dir": "flat to down", "conf": 33, "low": 140.0, "high": 174.0, "range": "$140.00–$174.00", "pct": "−12.71% to +8.49%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.19540229885057472, "max_window_width_fraction": 0.2, "status": "Pending", "thesis": "If sales channels hold as much stock as Citi reports, handset guidance has further to fall before the growth businesses can cover it."}, {"h": "1Y", "target": "2027-12-31", "dir": "up", "conf": 40, "low": 103.0, "high": 220.0, "range": "$103.00–$220.00", "pct": "−35.78% to +37.17%", "scoring_rule": "close-window-v1", "window_width_fraction": 0.5318181818181819, "max_window_width_fraction": null, "status": "Pending", "thesis": "Auto, custom silicon and licensing can replace lost phone profit if deliveries turn into cash."}]}]</script>
+<script>
+try {
+  const tg = window.Telegram && window.Telegram.WebApp;
+  if (tg) { tg.ready(); tg.expand(); }
+} catch (e) { console.warn('Telegram bridge unavailable', e); }
+
+const $ = id => document.getElementById(id);
+const rows = JSON.parse($('data').textContent);
+const TOP = { opp: ['TSM', 'ASML'], risk: ['QCOM', 'SIMO'] };
+const sign = (v, d) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d);
+const cap1 = s => s[0].toUpperCase() + s.slice(1);
+
+const cols = {
+  'Ticker': [x => x.t],
+  'Company': [x => x.name],
+  'Note': [x => 'Dec 31 (stale)'],
+  'Dec 30 close': [x => x.ref, x => x.refs],
+  'Dec 31 premarket': [x => x.q, x => x.qs],
+  'Quote time': [x => x.qtime],
+  'Vs close': [x => x.move, x => sign(x.move, 2) + '%'],
+  'RSI': [x => x.rsi, x => x.rsi.toFixed(1)],
+  'VEL5': [x => x.vel, x => sign(x.vel, 1)],
+  '30D': [x => x.f[1].dir],
+  '30D confidence': [x => x.f[1].conf],
+  '30D range': [x => x.f[1].low, x => x.f[1].range],
+  '90D': [x => x.f[2].dir],
+  '90D range': [x => x.f[2].low, x => x.f[2].range],
+  '1Y': [x => x.f[3].dir],
+  '1Y range': [x => x.f[3].low, x => x.f[3].range],
+  'Dec 31 call (ended)': [x => x.f[0].dir],
+  'Dec 31 range': [x => x.f[0].low, x => x.f[0].range]
+};
+const keys = Object.keys(cols);
+let asc = true;
+$('head').innerHTML = keys.map(k => `<th><button type="button" data-k="${k}">${k}</button></th>`).join('');
+$('sort').innerHTML = '<option value="default">Sort: note order</option>' + keys.map(k => `<option value="${k}">Sort: ${k}</option>`).join('');
+
+function card(x) {
+  const a = x.f[0], b = x.f[1];
+  return `<article data-t="${x.t}">
+<small class="pre">Stale · December 31 note, ${x.issued}</small>
+<h3>${x.t} <small>${x.name}</small></h3>
+<p class="call">30D: ${b.dir} · ${b.conf}/100 · <span class="nw">${b.range}</span></p>
+<p class="mute">December 31 call, ended: ${a.dir} · ${a.conf}/100 · <span class="nw">${a.range}</span></p>
+<ul><li>${x.catalyst}</li><li>${x.signal}</li><li><b class="risk">Risk:</b> ${x.risk}</li></ul>
+<details><summary>Prices, thesis and all four ranges</summary>
+<p>December 30 close ${x.refs}. December 31 premarket ${x.qs}, ${x.qtime} (${sign(x.move, 2)}%). Source: ${x.src}.</p>
+<p>Mytutopia, December 30 bar: RSI ${x.rsi.toFixed(1)}, VEL5 ${sign(x.vel, 1)}, momentum gate ${x.gate}.</p>
+${x.f.map(f => `<div class="row"><b>${f.h === "Today" ? "December 31" : f.h}: ${f.dir} · ${f.conf}/100 · ${f.range}</b><br><small>${f.target} regular close · ${f.pct} vs December 30 · width ${(f.window_width_fraction * 100).toFixed(2)}%, ${f.max_window_width_fraction ? 'cap ' + Math.round(f.max_window_width_fraction * 100) + '%' : 'no cap'} · ${f.status}</small><p>${f.thesis}</p></div>`).join('')}
+<div class="row"><b>Record before December 31</b><br><small>Closing-range rule, correct/wrong: one-day ${x.cal}, 30D ${x.cal30}. 90D and 1Y: none matured.<br>Older scoring, one-day, correct/partly/wrong: ${x.legacy}. Kept separate.${['NET', 'AMD', 'QCOM'].includes(x.t) ? '<br>The late-issued December 29 call also landed (1/0) and is counted separately.' : ''}</small></div>
+</details></article>`;
+}
+
+function render() {
+  const mode = $('filter').value, key = $('sort').value, q = $('query').value.trim().toUpperCase();
+  let items = rows.filter(x => x.t.includes(q) && (mode === 'all' || (mode === 'down30' && x.f[1].dir.includes('down')) || (mode === 'up3' && x.f.slice(1).every(f => f.dir.includes('up'))) || (TOP[mode] || []).includes(x.t)));
+  if (key !== 'default') {
+    const get = cols[key][0];
+    items.sort((a, b) => { const p = get(a), r = get(b); return (asc ? 1 : -1) * (typeof p === 'number' ? p - r : String(p).localeCompare(String(r))); });
+  } else if (TOP[mode]) {
+    items.sort((a, b) => TOP[mode].indexOf(a.t) - TOP[mode].indexOf(b.t));
+  }
+  $('list').innerHTML = items.map(x => `<tr>${keys.map(k => `<td>${(cols[k][1] || cols[k][0])(x)}</td>`).join('')}</tr>`).join('');
+  $('cards').innerHTML = items.map(card).join('') || '<p>No matching ticker.</p>';
+  document.querySelectorAll('th button').forEach(b => { b.textContent = b.dataset.k + (b.dataset.k === key ? (asc ? ' ↑' : ' ↓') : ''); });
+}
+$('filter').onchange = () => { $('sort').value = 'default'; asc = true; $('query').value = ''; render(); };
+$('sort').onchange = () => { asc = true; render(); };
+$('query').oninput = render;
+document.querySelectorAll('th button').forEach(b => { b.onclick = () => { asc = $('sort').value === b.dataset.k ? !asc : true; $('sort').value = b.dataset.k; render(); }; });
+render();
+
+if (window.Chart) {
+  Chart.defaults.color = '#a9bbcf';
+  Chart.defaults.borderColor = '#2a3a4d';
+  Chart.defaults.animation = false;
+  const byConf = (a, b) => b.f[1].conf - a.f[1].conf;
+  const bars = [...rows].sort(byConf);
+  new Chart($('conf'), {
+    type: 'bar',
+    data: { labels: bars.map(x => x.t + " " + x.f[1].conf), datasets: [{ data: bars.map(x => x.f[1].conf), backgroundColor: bars.map(x => x.f[1].dir.includes('down') ? '#ff9f8f' : x.f[1].dir === 'flat' ? '#8fb8ff' : '#7cdcd3'), borderRadius: 3 }] },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.raw + '/100, ' + bars[c.dataIndex].f[1].range } } },
+      scales: { x: { min: 0, max: 100 }, y: { grid: { display: false }, ticks: { autoSkip: false } } }
+    }
+  });
+  const labels = {
+    id: 'labels',
+    afterDatasetsDraw(c) {
+      const g = c.ctx; g.save(); g.font = '12px system-ui'; g.fillStyle = '#edf3fb';
+      c.getDatasetMeta(0).data.forEach((p, i) => {
+        const right = p.x > c.chartArea.right - 45;
+        if (rows[i].t === 'SIMO') { g.textAlign = 'center'; g.fillText('SIMO', p.x, p.y + 18); return; }
+        if (rows[i].t === 'TSM') { g.textAlign = 'right'; g.fillText('TSM', p.x - 8, p.y + 4); return; }
+        g.textAlign = right ? 'right' : 'left';
+        g.fillText(rows[i].t, p.x + (right ? -8 : 8), p.y + 4);
+      });
+      g.restore();
+    }
+  };
+  new Chart($('mom'), {
+    type: 'scatter',
+    data: { datasets: [{ data: rows.map(x => ({ x: x.rsi, y: x.vel })), pointRadius: 5, pointBackgroundColor: '#8fb8ff', pointBorderColor: '#8fb8ff' }] },
+    options: {
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => rows[c.dataIndex].t + ': RSI ' + c.raw.x + ', VEL5 ' + c.raw.y } } },
+      scales: { x: { min: 40, max: 70, title: { display: true, text: 'RSI (14)' } }, y: { min: -10, max: 8, title: { display: true, text: 'VEL5' } } }
+    },
+    plugins: [labels]
+  });
+} else {
+  document.querySelectorAll('.chart').forEach(c => { c.style.height = 'auto'; c.textContent = 'Chart unavailable. The table below has every value.'; });
+}
+window.__miniappSummaryLoaded = true;
+</script>
+</body>
+</html>
